@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="48" x2="0" y2="976">
+      <stop offset="0" stop-color="#16212C"/>
+      <stop offset="1" stop-color="#2F4C61"/>
+    </linearGradient>
+  </defs>
+
+  <!-- folded-corner tender document base -->
+  <rect x="48" y="48" width="928" height="928" rx="150" fill="url(#bg)"/>
+  <path d="M820 48 L976 48 L976 206 Z" fill="#5C7C93"/>
+  <path d="M820 48 L976 206 L820 206 Z" fill="#8FB0C6"/>
+
+  <!-- ground line -->
+  <rect x="196" y="872" width="632" height="20" rx="10" fill="#F2C14E"/>
+
+  <!-- white box-type support service van -->
+  <rect x="232" y="492" width="324" height="270" rx="34" fill="#FFFFFF"/>
+  <path d="M556 560 L700 560 L728 622 L728 762 L556 762 Z" fill="#FFFFFF"/>
+  <path d="M586 588 L676 588 L700 634 L586 634 Z" fill="#1C2836"/>
+
+  <!-- golden service wave marks on the cargo box -->
+  <path d="M330 664 A 86 82 0 0 1 458 664" fill="none" stroke="#F2C14E" stroke-width="22" stroke-linecap="round"/>
+  <path d="M354 650 A 52 50 0 0 1 434 650" fill="none" stroke="#F2C14E" stroke-width="18" stroke-linecap="round"/>
+  <path d="M376 638 A 26 26 0 0 1 412 638" fill="none" stroke="#F2C14E" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- golden response arcs on the right -->
+  <path d="M778 486 A 64 64 0 0 1 850 446" fill="none" stroke="#F2C14E" stroke-width="16" stroke-linecap="round"/>
+  <path d="M802 552 A 54 54 0 0 1 866 518" fill="none" stroke="#F2C14E" stroke-width="13" stroke-linecap="round"/>
+
+  <!-- golden wheels: ring first, hub disc after -->
+  <circle cx="344" cy="762" r="54" fill="#F2C14E"/>
+  <circle cx="344" cy="762" r="24" fill="#1C2836"/>
+  <circle cx="616" cy="762" r="54" fill="#F2C14E"/>
+  <circle cx="616" cy="762" r="24" fill="#1C2836"/>
+</svg>
